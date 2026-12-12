@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "dependencies": {
-    "hono": "^4.0.0",
+    "hono": "^5.0.0",
     "elysia": "^1.0.0"
   }
 }
